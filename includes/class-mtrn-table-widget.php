@@ -1,10 +1,10 @@
 <?php
 /**
  * Widget class for Tournament Tables
- * 
+ *
  * @package MeinTurnierplan
  * @since   0.3.0
- * @version 1.2.2
+ * @version 1.3.0
  */
 
 // Prevent direct access
